@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pvn-sas.com/sitemap.xml
